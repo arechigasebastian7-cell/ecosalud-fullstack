@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoSalud | Sistema Web</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <h1>EcoSalud</h1>
+      <a href="#productos">Productos</a>
+    </nav>
+
+    <section class="hero-content">
+      <h2>Plataforma web sustentable</h2>
+      <p>
+        Sistema full stack para registrar, consultar y controlar productos ecológicos
+        mediante una API conectada a una base de datos SQL.
+      </p>
+      <button onclick="document.getElementById('productos').scrollIntoView()">Ver productos</button>
+    </section>
+  </header>
+
+  <main>
+    <section class="cards">
+      <article>
+        <h3>Base de datos</h3>
+        <p>PostgreSQL para almacenamiento estructurado, seguro y escalable.</p>
+      </article>
+      <article>
+        <h3>Servidor</h3>
+        <p>Servidor PC empresarial con Linux Ubuntu Server LTS.</p>
+      </article>
+      <article>
+        <h3>Seguridad</h3>
+        <p>Helmet, CORS, HTTPS, firewall, roles y respaldos programados.</p>
+      </article>
+    </section>
+
+    <section id="productos" class="panel">
+      <h2>Gestión de productos</h2>
+
+      <form id="productoForm">
+        <input type="text" id="nombre" placeholder="Nombre del producto" required />
+        <input type="text" id="categoria" placeholder="Categoría" required />
+        <input type="number" id="precio" placeholder="Precio" min="0" required />
+        <input type="number" id="stock" placeholder="Stock" min="0" required />
+        <button type="submit">Agregar producto</button>
+      </form>
+
+      <p id="mensaje"></p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Producto</th>
+            <th>Categoría</th>
+            <th>Precio</th>
+            <th>Stock</th>
+            <th>Acción</th>
+          </tr>
+        </thead>
+        <tbody id="tablaProductos"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Actividad II - Desarrollo Integral de Software</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
